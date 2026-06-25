@@ -1,0 +1,2008 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Om Sri Fashion Boutique</title>
+
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              maroon: "#8B004B",
+              rose: "#C2185B",
+              gold: "#D4AF37",
+              pinkSoft: "#FFF2F6",
+              cream: "#FFF8F0",
+            },
+            fontFamily: {
+              playfair: ["Playfair Display", "serif"],
+              poppins: ["Poppins", "sans-serif"],
+            },
+          },
+        },
+      };
+    </script>
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700;800&family=Poppins:wght@300;400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"
+    />
+
+    <style>
+      html {
+        scroll-behavior: smooth;
+      }
+
+      .gold-line {
+        background: linear-gradient(90deg, transparent, #d4af37, transparent);
+      }
+
+      .luxury-card {
+        background: rgba(255, 255, 255, 0.75);
+        backdrop-filter: blur(18px);
+        border: 1px solid rgba(212, 175, 55, 0.35);
+        box-shadow: 0 10px 30px rgba(139, 0, 75, 0.15);
+      }
+
+      .hero-bg {
+        background:
+          radial-gradient(
+            circle at 10% 15%,
+            rgba(255, 190, 210, 0.75),
+            transparent 28%
+          ),
+          radial-gradient(
+            circle at 90% 10%,
+            rgba(255, 220, 160, 0.55),
+            transparent 25%
+          ),
+          linear-gradient(135deg, #fff2f6 0%, #fff8f0 45%, #ffe1ec 100%);
+      }
+
+      .btn-glow {
+        box-shadow: 0 12px 30px rgba(194, 24, 91, 0.35);
+      }
+
+      @keyframes fadeUp {
+        from {
+          opacity: 0;
+          transform: translateY(35px);
+        }
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes floatLogo {
+        0%,
+        100% {
+          transform: translateY(0);
+        }
+        50% {
+          transform: translateY(-14px);
+        }
+      }
+
+      @keyframes shine {
+        0% {
+          transform: translateX(-130%);
+        }
+        100% {
+          transform: translateX(140%);
+        }
+      }
+
+      @keyframes pulseGold {
+        0%,
+        100% {
+          box-shadow: 0 0 0 rgba(212, 175, 55, 0.2);
+        }
+        50% {
+          box-shadow: 0 0 40px rgba(212, 175, 55, 0.45);
+        }
+      }
+
+      .animate-fade-up {
+        opacity: 0;
+        animation: fadeUp 0.9s ease forwards;
+      }
+
+      .delay-1 {
+        animation-delay: 0.2s;
+      }
+      .delay-2 {
+        animation-delay: 0.4s;
+      }
+      .delay-3 {
+        animation-delay: 0.6s;
+      }
+      .delay-4 {
+        animation-delay: 0.8s;
+      }
+
+      .float-logo {
+        animation: floatLogo 4s ease-in-out infinite;
+      }
+      .pulse-gold {
+        animation: pulseGold 3s ease-in-out infinite;
+      }
+
+      .shine-btn {
+        position: relative;
+        overflow: hidden;
+      }
+
+      .shine-btn::after {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 45%;
+        height: 100%;
+        background: linear-gradient(
+          90deg,
+          transparent,
+          rgba(255, 255, 255, 0.55),
+          transparent
+        );
+        animation: shine 2.8s infinite;
+      }
+
+      .scroll-animate {
+        opacity: 0;
+        transform: translateY(45px);
+        transition: all 0.9s ease;
+      }
+
+      .scroll-animate.show {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .swiper {
+        padding: 20px 10px 55px;
+      }
+
+      .swiper-pagination-bullet {
+        background: #c2185b;
+        opacity: 0.35;
+      }
+
+      .swiper-pagination-bullet-active {
+        background: #8b004b;
+        opacity: 1;
+        width: 24px;
+        border-radius: 20px;
+      }
+    </style>
+  </head>
+
+  <body class="font-poppins text-maroon bg-pinkSoft">
+    <header
+      class="fixed top-0 left-0 w-full z-50 bg-white/75 backdrop-blur-xl border-b border-gold/30"
+    >
+      <nav
+        class="max-w-7xl mx-auto px-5 md:px-8 py-3 flex items-center justify-between"
+      >
+        <a href="#home" class="flex items-center gap-3">
+          <img
+            src="img/3d.png"
+            class="w-14 h-14 rounded-full object-cover border-2 border-gold shadow-md"
+            alt="Om Sri Logo"
+          />
+          <div>
+            <h1
+              class="font-playfair text-2xl font-bold text-maroon leading-none"
+            >
+              Om Sri
+            </h1>
+            <p class="text-xs tracking-[3px] uppercase text-rose font-semibold">
+              Fashion Boutique
+            </p>
+          </div>
+        </a>
+
+        <div class="hidden md:flex items-center gap-8 text-sm font-semibold">
+          <a href="#home" class="hover:text-rose transition">Home</a>
+          <a href="#about" class="hover:text-rose transition">About</a>
+          <a href="#gallery" class="hover:text-rose transition">Gallery</a>
+          <a href="#journey" class="hover:text-rose transition">Journey</a>
+          <a href="#contact" class="hover:text-rose transition">Contact</a>
+        </div>
+
+        <a
+          href="https://wa.me/917530058420"
+          class="shine-btn hidden md:inline-block bg-maroon text-white px-6 py-2 rounded-full font-semibold hover:bg-rose transition btn-glow"
+        >
+          Book Now
+        </a>
+
+        <button id="menuBtn" class="md:hidden text-3xl text-maroon">☰</button>
+      </nav>
+
+      <div
+        id="mobileMenu"
+        class="hidden md:hidden px-6 pb-5 bg-white/95 border-t border-gold/30"
+      >
+        <a href="#home" class="block py-2 font-semibold">Home</a>
+        <a href="#about" class="block py-2 font-semibold">About</a>
+        <a href="#reviews" class="block py-2 font-semibold">Reviews</a>
+        <a href="#journey" class="block py-2 font-semibold">Journey</a>
+        <a
+          href="https://wa.me/917530058420"
+          class="block mt-2 text-center bg-maroon text-white px-5 py-2 rounded-full font-semibold"
+          >Book Now</a
+        >
+      </div>
+    </header>
+
+    <!-- <section
+      id="home"
+      class="hero-bg min-h-screen pt-28 pb-16 flex items-center overflow-hidden"
+    >
+      <div
+        class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-12 items-center"
+      >
+        <div>
+          <div
+            class="animate-fade-up inline-flex items-center gap-2 bg-white/70 border border-gold/40 rounded-full px-5 py-2 mb-6 shadow-sm"
+          >
+            <span class="text-gold">✦</span>
+            <span class="text-sm font-semibold tracking-[2px] uppercase"
+              >Your Style, Our Passion</span
+            >
+          </div>
+
+          <h2
+            class="animate-fade-up delay-1 font-playfair text-5xl md:text-7xl font-extrabold leading-tight text-maroon"
+          >
+            Transforming <span class="text-rose">Beauty</span>, Style &
+            Tradition
+          </h2>
+
+          <p
+            class="animate-fade-up delay-2 mt-6 text-lg md:text-xl text-maroon/75 leading-9 max-w-2xl"
+          >
+            Om Sri Fashion Boutique offers bridal makeup, bridal Aari work
+            blouse, saree draping, mehendi, tailoring, boutique collections, and
+            creative classes with elegance and passion.
+          </p>
+
+          <div class="animate-fade-up delay-3 mt-8 flex flex-wrap gap-4">
+            <a
+              href="https://wa.me/917530058420"
+              class="shine-btn bg-maroon text-white px-8 py-3 rounded-full font-bold hover:bg-rose transition btn-glow"
+            >
+              Book Appointment
+            </a>
+
+            <a
+              href="#about"
+              class="border-2 border-gold bg-white/60 text-maroon px-8 py-3 rounded-full font-bold hover:bg-gold hover:text-white transition"
+            >
+              Know More
+            </a>
+          </div>
+
+          <div
+            class="animate-fade-up delay-4 mt-10 grid grid-cols-2 md:grid-cols-4 gap-4 max-w-2xl"
+          >
+            <div
+              class="luxury-card rounded-2xl p-4 text-center hover:-translate-y-2 transition duration-300"
+            >
+              <h3 class="text-2xl font-playfair font-bold text-rose">9+</h3>
+              <p class="text-xs font-semibold">Services</p>
+            </div>
+            <div
+              class="luxury-card rounded-2xl p-4 text-center hover:-translate-y-2 transition duration-300"
+            >
+              <h3 class="text-2xl font-playfair font-bold text-rose">100%</h3>
+              <p class="text-xs font-semibold">Self Made</p>
+            </div>
+            <div
+              class="luxury-card rounded-2xl p-4 text-center hover:-translate-y-2 transition duration-300"
+            >
+              <h3 class="text-2xl font-playfair font-bold text-rose">Award</h3>
+              <p class="text-xs font-semibold">Azubha Recognition Gala 2024</p>
+            </div>
+            <div
+              class="luxury-card rounded-2xl p-4 text-center hover:-translate-y-2 transition duration-300"
+            >
+              <h3 class="text-2xl font-playfair font-bold text-rose">
+                Dindigul
+              </h3>
+              <p class="text-xs font-semibold">Location</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative animate-fade-up delay-2">
+          <div
+            class="absolute -top-10 -right-10 w-64 h-64 bg-gold/30 blur-3xl rounded-full"
+          ></div>
+          <div
+            class="absolute -bottom-10 -left-10 w-64 h-64 bg-rose/20 blur-3xl rounded-full"
+          ></div>
+
+          <div
+            class="relative luxury-card rounded-[40px] p-5 md:p-8 float-logo pulse-gold"
+          >
+            <img
+              src="logo.png"
+              alt="Om Sri Fashion Boutique"
+              class="w-full rounded-[32px] object-cover shadow-2xl"
+            />
+
+            <div class="mt-6 bg-white/70 rounded-3xl p-5 border border-gold/30">
+              <h3 class="font-playfair text-3xl font-bold text-maroon">
+                Om Sri Fashion Boutique
+              </h3>
+              <p class="mt-2 text-maroon/70">
+                Bridal Makeup • Aari Work • Boutique • Tailoring
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section> -->
+
+    <!-- HERO SECTION -->
+    <section
+      id="home"
+      class="hero-bg min-h-screen pt-28 pb-16 flex items-center overflow-hidden"
+    >
+      <div
+        class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-12 items-center"
+      >
+        <div>
+          <div
+            class="animate-fade-up inline-flex items-center gap-2 bg-white/70 border border-gold/40 rounded-full px-5 py-2 mb-6 shadow-sm"
+          >
+            <span class="text-gold">✦</span>
+            <span class="text-sm font-semibold tracking-[2px] uppercase">
+              Your Style, Our Passion
+            </span>
+          </div>
+
+          <h2
+            class="animate-fade-up delay-1 font-playfair text-5xl md:text-5xl font-extrabold leading-tight text-maroon"
+          >
+            Crafting <span class="text-rose">Beauty</span> with Passion &
+            Tradition
+          </h2>
+
+          <p
+            class="animate-fade-up delay-2 mt-6 text-sm md:text-lg text-maroon/75 leading-9 max-w-2xl"
+          >
+            At Om Sri Fashion Boutique, we specialize in bridal makeup, Aari embroidery, saree draping, boutique collections, tailoring, and personalized styling. Every service is crafted with creativity, elegance, and attention to detail, making every special occasion truly memorable. Creating unforgettable moments with beauty, craftsmanship, and personalized care.
+          </p>
+
+          <div class="animate-fade-up delay-3 mt-8 flex flex-wrap gap-4">
+            <a
+              href="https://wa.me/917530058420"
+              class="shine-btn bg-maroon text-white px-8 py-3 rounded-full font-bold hover:bg-rose transition btn-glow"
+            >
+              Book Appointment
+            </a>
+
+            <a
+              href="#gallery"
+              class="border-2 border-gold bg-white/60 text-maroon px-8 py-3 rounded-full font-bold hover:bg-gold hover:text-white transition"
+            >
+              View Gallery
+            </a>
+          </div>
+        </div>
+
+        <div class="relative animate-fade-up delay-2">
+          <div
+            class="absolute -top-10 -right-10 w-64 h-64 bg-gold/30 blur-3xl rounded-full"
+          ></div>
+
+          <div class="relative luxury-card rounded-[40px] p-4 float-logo">
+            <img
+              src="img/8.webp"
+              alt="Om Sri Founder"
+              class="hero-image w-full h-[620px] object-cover rounded-[32px] shadow-2xl"
+            />
+
+            <div
+              class="absolute bottom-8 left-8 right-8 bg-white/80 backdrop-blur-xl rounded-3xl p-5 border border-gold/30"
+            >
+              <h3 class="font-playfair text-3xl font-bold text-maroon">
+                Om Sri Fashion Boutique
+              </h3>
+              <p class="mt-2 text-maroon/70">
+                Bridal Makeup • Aari Work • Boutique Collections • Tailoring
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT SECTION -->
+    <section id="about" class="py-24 bg-white overflow-hidden relative">
+      <div
+        class="absolute top-10 left-10 w-40 h-40 bg-rose/10 rounded-full blur-3xl"
+      ></div>
+      <div
+        class="absolute bottom-10 right-10 w-52 h-52 bg-gold/20 rounded-full blur-3xl"
+      ></div>
+
+      <div
+        class="max-w-7xl mx-auto px-5 md:px-8 grid lg:grid-cols-2 gap-14 items-center relative z-10"
+      >
+        <div class="scroll-animate">
+          <img
+            src="img/7.jpeg"
+            alt="Founder"
+            class="w-full h-[620px] object-cover rounded-[40px] shadow-2xl border-4 border-white"
+          />
+        </div>
+
+        <div class="scroll-animate luxury-card rounded-[36px] p-8 md:p-10">
+         <p class="text-rose uppercase tracking-[5px] text-sm font-bold">
+  THE WOMAN BEHIND OM SRI
+</p>
+
+          <h2 class="font-playfair text-4xl leading-tight font-bold mt-3 text-maroon">
+  A Self-Made
+  <br>
+  Entrepreneur
+  <br>
+  Built Through Passion
+</h2>
+
+          <div class="w-40 h-[2px] gold-line my-6"></div>
+
+          <p class="text-maroon/75 leading-8">
+            Her journey started with a strong passion to learn and grow. While
+            working, she invested her own earnings into learning professional
+            skills like makeup artistry and Aari work.
+          </p>
+
+          <p class="mt-4 text-maroon/75 leading-8">
+            Step by step, she used every opportunity to improve herself. From
+            makeup to Aari work, from classes to boutique collections, she
+            transformed her skills into a meaningful business.
+          </p>
+          <p class="mt-4 text-maroon/75 leading-8">
+  Today, Om Sri Fashion Boutique stands as a reflection of her dedication,
+  creativity, and continuous learning—serving every client with elegance,
+  confidence, and heartfelt craftsmanship.
+</p>
+
+       
+        </div>
+      </div>
+    </section>
+
+
+    <!-- GALLERY SECTION -->
+    <section
+      id="gallery"
+      class="py-24 bg-gradient-to-br from-pinkSoft via-white to-cream overflow-hidden"
+    >
+      <div class="max-w-7xl mx-auto px-5 md:px-8">
+        <!-- Heading -->
+        <div class="text-center mb-12 scroll-animate">
+          <p class="text-rose uppercase tracking-[4px] text-sm font-bold">
+            Our Portfolio
+          </p>
+
+          <h2
+            class="font-playfair text-4xl md:text-5xl font-bold mt-3 text-maroon"
+          >
+            Beauty • Aari • Boutique
+          </h2>
+
+          <div class="w-48 h-[2px] gold-line mx-auto mt-6"></div>
+
+          <p class="mt-5 text-maroon/70 max-w-2xl mx-auto">
+            Explore our bridal transformations, Aari creations, and boutique
+            journey.
+          </p>
+        </div>
+
+        <!-- Tabs -->
+        <div class="flex justify-center flex-wrap gap-4 mb-12">
+          <button
+            class="gallery-tab bg-maroon text-white px-8 py-3 rounded-full font-semibold shadow-lg"
+            data-tab="makeup"
+          >
+            Makeup
+          </button>
+           <button
+            class="gallery-tab border border-gold text-maroon px-8 py-3 rounded-full font-semibold bg-white"
+            data-tab="hair"
+          >
+            Hair Style
+          </button>
+
+          <button
+            class="gallery-tab border border-gold text-maroon px-8 py-3 rounded-full font-semibold bg-white"
+            data-tab="aari"
+          >
+            Aari Work
+          </button>
+          <button
+            class="gallery-tab border border-gold text-maroon px-8 py-3 rounded-full font-semibold bg-white"
+            data-tab="saree"
+          >
+            Saree Dropping
+          </button>
+          <button
+            class="gallery-tab border border-gold text-maroon px-8 py-3 rounded-full font-semibold bg-white"
+            data-tab="gift"
+          >Gift
+          </button>
+
+          <button
+            class="gallery-tab border border-gold text-maroon px-8 py-3 rounded-full font-semibold bg-white"
+            data-tab="student"
+          >
+            Student Work
+          </button>
+        </div>
+
+        <!-- MAKEUP -->
+        <div
+          id="makeup"
+          class="gallery-content grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-1.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-2.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-3.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-4.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-5.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-6.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-7.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-8.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-9.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-10.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-11.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-12.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+         
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-14.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-15.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-16.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-17.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-18.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-19.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-20.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-21.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-22.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-23.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-24.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-25.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/bridal/bri-26.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+
+         
+        </div>
+
+        <!-- AARI -->
+        <div
+          id="aari"
+          class="gallery-content hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/aari/aari-1.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/aari/aari-2.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/aari/aari-4.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/aari/aari-5.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/aari/aari-6.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/aari/aari-7.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/aari/aari-8.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/aari/aari-9.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/aari/aari-10.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/aari/aari-11.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/aari/aari-12.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+           </div>
+         
+
+          
+
+        <!-- STUDIO -->
+        <div
+          id="studio"
+          class="gallery-content hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/0.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/3.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/4.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+        </div>
+     
+
+       <!-- Hair Style -->
+        <div
+          id="hair"
+          class="gallery-content hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/hair/hair-1.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/hair/hair-2.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/hair/hair-3.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/hair/hair-4.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+
+        </div>
+
+           <!-- Saree -->
+        <div
+          id="saree"
+          class="gallery-content hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+         
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/saree/saree-2.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/saree/saree-3.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/saree/saree-4.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+
+        </div>
+
+          <!-- Gift -->
+        <div
+          id="gift"
+          class="gallery-content hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/gift/gift-1.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/gift/gift-2.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+        </div>
+
+         <!-- Student -->
+        <div
+          id="student"
+          class="gallery-content hidden grid sm:grid-cols-2 lg:grid-cols-3 gap-6"
+        >
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/Stud/stud-1.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/Stud/stud-2.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/Stud/stud-3.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/Stud/stud-4.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/Stud/stud-5.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/Stud/stud-6.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/Stud/stud-7.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/Stud/stud-8.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/Stud/stud-9.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/Stud/stud-10.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+          <div class="group overflow-hidden rounded-[32px] shadow-xl bg-white">
+            <img
+              src="img/Stud/stud-11.jpeg"
+              class="w-full h-[420px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+         
+        </div>
+
+
+
+      </div>
+    </section>
+
+    <!-- BOUTIQUE OUTLOOK -->
+    <section class="py-24 bg-gradient-to-br from-pinkSoft via-white to-cream">
+      <div class="max-w-7xl mx-auto px-5 md:px-8">
+        <div class="grid lg:grid-cols-2 gap-12 items-center">
+          <div class="scroll-animate luxury-card rounded-[36px] p-8 md:p-10">
+            <p class="text-rose uppercase tracking-[4px] text-sm font-bold">
+              Our Boutique
+            </p>
+
+            <h2
+              class="font-playfair text-4xl md:text-5xl font-bold mt-3 text-maroon"
+            >
+              Visit Om Sri Fashion Boutique
+            </h2>
+
+            <div class="w-40 h-[2px] gold-line my-6"></div>
+
+            <p class="text-maroon/75 leading-8">
+              Om Sri Fashion Boutique is a place where beauty, fashion, handmade
+              designs, and creativity come together. From boutique collections
+              to bridal services, every detail is created with care.
+            </p>
+            <p class="mt-4 text-maroon/75 leading-8">
+  Visit us for bridal makeup, Aari work, saree draping, boutique collections,
+  tailoring, and personalized fashion services.
+</p>
+
+            <a
+              href="https://wa.me/917530058420"
+              class="shine-btn inline-block mt-8 bg-maroon text-white px-8 py-3 rounded-full font-bold hover:bg-rose transition btn-glow"
+            >
+              Contact Boutique
+            </a>
+          </div>
+
+          <div
+            class="scroll-animate group overflow-hidden rounded-[40px] shadow-2xl border-4 border-white"
+          >
+            <img
+              src="img/0.jpeg"
+              alt="Om Sri Boutique"
+              class="w-full h-[620px] object-cover group-hover:scale-110 transition duration-700"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+  <section id="about" class="py-24 bg-white overflow-hidden">
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center mb-14 scroll-animate">
+      <p class="text-rose uppercase tracking-[5px] text-sm font-bold">
+        Why Choose Om Sri
+      </p>
+
+      <h2 class="font-playfair text-4xl md:text-5xl font-bold mt-3 text-maroon">
+        Beauty, Fashion & Creativity in One Place
+      </h2>
+
+      <div class="w-48 h-[2px] gold-line mx-auto mt-6"></div>
+
+      <p class="mt-5 text-maroon/70 max-w-2xl mx-auto leading-8">
+        From bridal makeup to Aari work and boutique collections, every service
+        is crafted with passion, elegance, and personal care.
+      </p>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-12 items-center">
+      <!-- LEFT SIDE -->
+      <div class="scroll-animate luxury-card rounded-[36px] p-8 md:p-10">
+        <p class="text-rose uppercase tracking-[4px] text-sm font-bold">
+          Our Strength
+        </p>
+
+        <h3 class="font-playfair text-4xl font-bold mt-3 text-maroon leading-tight">
+          A Self-Made Brand Built with Passion
+        </h3>
+
+        <p class="mt-5 text-maroon/70 leading-8">
+          Om Sri Fashion Boutique brings together makeup artistry, Aari design,
+          boutique collections, saree draping, tailoring, and creative classes
+          under one trusted brand.
+        </p>
+
+        <div class="mt-8 grid sm:grid-cols-3 gap-4">
+
+  <!-- Self Made -->
+  <div class="rounded-2xl bg-pinkSoft p-5 text-center border border-gold/30 hover:-translate-y-1 transition">
+    <div class="text-4xl text-rose mb-3">
+      <i class="fa-solid fa-seedling"></i>
+    </div>
+    <h3 class="font-playfair text-2xl font-bold text-rose">100%</h3>
+    <p class="text-sm mt-1">Self-Made Journey</p>
+  </div>
+
+  <!-- Services -->
+  <div class="rounded-2xl bg-pinkSoft p-5 text-center border border-gold/30 hover:-translate-y-1 transition">
+    <div class="text-4xl text-rose mb-3">
+      <i class="fa-solid fa-star"></i>
+    </div>
+    <h3 class="font-playfair text-2xl font-bold text-rose">9+</h3>
+    <p class="text-sm mt-1">Professional Services</p>
+  </div>
+
+  <!-- Award -->
+  <div class="rounded-2xl bg-pinkSoft p-5 text-center border border-gold/30 hover:-translate-y-1 transition">
+    <div class="text-4xl text-rose mb-3">
+      <i class="fa-solid fa-award"></i>
+    </div>
+    <h3 class="font-playfair text-lg font-bold text-rose">2024</h3>
+    <p class="text-sm mt-1">Azubha Recognition Gala</p>
+  </div>
+
+</div>
+      </div>
+
+      <!-- RIGHT SIDE -->
+      <div class="grid sm:grid-cols-2 gap-5">
+
+  <!-- Makeup Artist -->
+  <div class="scroll-animate bg-pinkSoft rounded-3xl p-7 border border-gold/30 shadow-lg hover:-translate-y-2 hover:shadow-xl transition duration-300">
+    <div class="text-4xl text-rose mb-4">
+      <i class="fa-solid fa-wand-magic-sparkles"></i>
+    </div>
+    <h3 class="font-playfair text-2xl font-bold">Makeup Artist</h3>
+    <p class="mt-3 text-maroon/70 leading-7">
+      Bridal and occasion makeup with elegant finishing.
+    </p>
+  </div>
+
+  <!-- Aari Designer -->
+  <div class="scroll-animate bg-pinkSoft rounded-3xl p-7 border border-gold/30 shadow-lg hover:-translate-y-2 hover:shadow-xl transition duration-300">
+    <div class="text-4xl text-rose mb-4">
+      <i class="fa-solid fa-scissors"></i>
+    </div>
+    <h3 class="font-playfair text-2xl font-bold">Aari Designer</h3>
+    <p class="mt-3 text-maroon/70 leading-7">
+      Customized bridal blouse and hand embroidery work.
+    </p>
+  </div>
+
+  <!-- Boutique Owner -->
+  <div class="scroll-animate bg-pinkSoft rounded-3xl p-7 border border-gold/30 shadow-lg hover:-translate-y-2 hover:shadow-xl transition duration-300">
+    <div class="text-4xl text-rose mb-4">
+      <i class="fa-solid fa-store"></i>
+    </div>
+    <h3 class="font-playfair text-2xl font-bold">Boutique Owner</h3>
+    <p class="mt-3 text-maroon/70 leading-7">
+      Sarees and churidar collections for women.
+    </p>
+  </div>
+
+  <!-- Recognition -->
+  <div class="scroll-animate bg-pinkSoft rounded-3xl p-7 border border-gold/30 shadow-lg hover:-translate-y-2 hover:shadow-xl transition duration-300">
+    <div class="text-4xl text-rose mb-4">
+      <i class="fa-solid fa-award"></i>
+    </div>
+    <h3 class="font-playfair text-2xl font-bold">Recognition</h3>
+    <p class="mt-3 text-maroon/70 leading-7">
+      Selected for Homepreneur Award recognition.
+    </p>
+  </div>
+
+</div>
+    </div>
+  </div>
+</section>
+
+    <!-- JOurney -->
+
+    <section
+      id="journey"
+      class="py-24 bg-gradient-to-br from-pinkSoft via-cream to-pinkSoft"
+    >
+      <div class="max-w-6xl mx-auto px-5 md:px-8">
+        <div class="text-center mb-16 scroll-animate">
+          <p class="text-rose uppercase tracking-[4px] text-sm font-bold">
+            Our Journey
+          </p>
+          <h2
+            class="font-playfair text-4xl md:text-5xl font-bold mt-3 text-maroon"
+          >
+            From Passion to Purpose
+          </h2>
+          <div class="w-48 h-[2px] gold-line mx-auto mt-6"></div>
+        </div>
+
+        <div class="relative">
+          <div
+            class="hidden md:block absolute left-1/2 top-0 h-full w-[2px] bg-gold/50 -translate-x-1/2"
+          ></div>
+
+          <div class="space-y-10">
+            <div
+              class="scroll-animate md:grid md:grid-cols-2 md:gap-12 items-center"
+            >
+              <div
+                class="md:text-right luxury-card rounded-3xl p-7 hover:-translate-y-2 transition duration-300"
+              >
+                <span class="text-sm font-bold text-rose">Step 01</span> &nbsp;
+                <i class="fa-solid fa-briefcase text-md text-rose mb-4"></i>
+                <h3 class="font-playfair text-2xl font-bold mt-2">
+                  Started Working & Saving
+                </h3>
+                <p class="mt-3 text-maroon/70 leading-7">
+                  She started her journey by working and saving from her own
+                  earnings.
+                </p>
+              </div>
+              <div class="hidden md:block"></div>
+            </div>
+
+            <div
+              class="scroll-animate md:grid md:grid-cols-2 md:gap-12 items-center"
+            >
+              <div class="hidden md:block"></div>
+              <div
+                class="luxury-card rounded-3xl p-7 hover:-translate-y-2 transition duration-300"
+              >
+                <span class="text-sm font-bold text-rose">Step 02</span> &nbsp;
+                <i class="fa-solid fa-wand-magic-sparkles text-md text-rose mb-4"></i>
+                <h3 class="font-playfair text-2xl font-bold mt-2">
+                  Learned Makeup Artistry
+                </h3>
+                <p class="mt-3 text-maroon/70 leading-7">
+                  She invested in makeup courses and developed her creative
+                  beauty skills.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="scroll-animate md:grid md:grid-cols-2 md:gap-12 items-center"
+            >
+              <div
+                class="md:text-right luxury-card rounded-3xl p-7 hover:-translate-y-2 transition duration-300"
+              >
+                <span class="text-sm font-bold text-rose">Step 03</span> &nbsp;
+                <i class="fa-solid fa-scissors text-md text-rose mb-4"></i>
+                <h3 class="font-playfair text-2xl font-bold mt-2">
+                  Started Aari Work
+                </h3>
+                <p class="mt-3 text-maroon/70 leading-7">
+                  She expanded her talent into Aari work, bridal blouse designs,
+                  and classes.
+                </p>
+              </div>
+              <div class="hidden md:block"></div>
+            </div>
+
+            <div
+              class="scroll-animate md:grid md:grid-cols-2 md:gap-12 items-center"
+            >
+              <div class="hidden md:block"></div>
+              <div
+                class="luxury-card rounded-3xl p-7 hover:-translate-y-2 transition duration-300"
+              >
+                <span class="text-sm font-bold text-rose">Step 04</span> &nbsp;
+                <i class="fa-solid fa-bag-shopping text-md text-rose mb-4"></i>
+                <h3 class="font-playfair text-2xl font-bold mt-2">
+                  Launched Boutique
+                </h3>
+                <p class="mt-3 text-maroon/70 leading-7">
+                  She started Om Sri Fashion Boutique with sarees, churidar
+                  collections, and tailoring work.
+                </p>
+              </div>
+            </div>
+
+            <div
+              class="scroll-animate md:grid md:grid-cols-2 md:gap-12 items-center"
+            >
+              <div
+                class="md:text-right luxury-card rounded-3xl p-7 hover:-translate-y-2 transition duration-300"
+              >
+                <span class="text-sm font-bold text-rose">Step 05</span> &nbsp;
+                <i class="fa-solid fa-trophy text-md text-rose mb-4"></i>
+                <h3 class="font-playfair text-2xl font-bold mt-2">
+                  Homepreneur Award Selection
+                </h3>
+                <p class="mt-3 text-maroon/70 leading-7">
+                  Her self-made journey and business growth earned recognition
+                  through Homepreneur Award selection.
+                </p>
+              </div>
+              <div class="hidden md:block"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Review -->
+
+    
+    <section
+      id="reviews"
+      class="py-24 bg-gradient-to-br from-pinkSoft via-white to-cream overflow-hidden"
+    >
+      <div class="max-w-7xl mx-auto px-5 md:px-8">
+        <div class="text-center mb-12 scroll-animate">
+          <p class="text-rose uppercase tracking-[4px] text-sm font-bold">
+            Client Love
+          </p>
+          <h2
+            class="font-playfair text-4xl md:text-5xl font-bold mt-3 text-maroon"
+          >
+            WhatsApp & Google Reviews
+          </h2>
+          <div class="w-48 h-[2px] gold-line mx-auto mt-6"></div>
+        </div>
+
+        <div class="swiper reviewSwiper scroll-animate">
+          <div class="swiper-wrapper">
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-green-500 text-white flex items-center justify-center text-xl"
+                    >
+                      ☎
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">Rooth</h3>
+                      <p class="text-red-400 text-xs">(Bridal Client )</p>
+                      <p class="text-green-600 text-sm font-semibold">
+                        WhatsApp Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <p class="text-maroon/75 leading-8">
+                  The Beautiful Work from om Sri fashion.... I really loved
+                  it...🥰🥰🥰awesome experience... Very humble service... And
+                  price is very budget friendly...... 🥰
+                </p>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-green-500 text-white flex items-center justify-center text-xl"
+                    >
+                      ☎
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">Princy</h3>
+                      <p class="text-red-400 text-xs">(Aari Client )</p>
+                      <p class="text-green-600 text-sm font-semibold">
+                        WhatsApp Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <p class="text-maroon/75 leading-8">
+                  "I absolutely loved the Aari work blouse! The embroidery is
+                  beautifully detailed, neat, and finished with great precision.
+                  Every stitch reflects the effort, creativity <a href="" class="text-blue-600">Read More...</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-green-500 text-white flex items-center justify-center text-xl"
+                    >
+                      ☎
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">Bridal Client</h3>
+                      <p class="text-green-600 text-sm font-semibold">
+                        WhatsApp Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <p class="text-maroon/75 leading-8">
+                  i am loved your pridal makeup with affordable price, it's
+                  filled with my joy and beautiful day .... your not olny
+                  beautician ✨ you are making beautiful memories.....🥰 <a href="" class="text-blue-600">Read More...</a>
+                </p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-green-500 text-white flex items-center justify-center text-xl"
+                    >
+                      ☎
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">shivaranjini</h3>
+                      <p class="text-red-400 text-xs">(Bridal Client )</p>
+                      <p class="text-green-600 text-sm font-semibold">
+                        WhatsApp Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <p class="text-maroon/75 leading-8">
+                  Na sonnadhu kammi sis .... rommba rommba happy ahna day.unga
+                  makeup enacu mattu illa enoda family and friends ellaru rommba
+                  like panaga then unga contact details ketanga next avnga
+                  function ku book panna , enacu marriage agghi 8month Achu but
+                  ippo varaikum solluvanga <a href="" class="text-blue-600">Read More...</a>
+                </p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-green-500 text-white flex items-center justify-center text-xl"
+                    >
+                      ☎
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">Haros</h3>
+                      <p class="text-red-400 text-xs">(Bridal Client )</p>
+                      <p class="text-green-600 text-sm font-semibold">
+                        WhatsApp Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <p class="text-maroon/75 leading-8">
+                  I am delighted to write this review for you bakiya . you're
+                  provided makeup services for my wife a week ago, and the
+                  experience was exceptional from start to finish. You have an
+                  incredible eye for detail, understanding exactly what features
+                  to highlight while maintaining a natural, glowing look. <a href="" class="text-blue-600">Read More...</a>
+                </p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-green-500 text-white flex items-center justify-center text-xl"
+                    >
+                      ☎
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">Vairavel</h3>
+                      <p class="text-red-400 text-xs">(Bridal Client )</p>
+                      <p class="text-green-600 text-sm font-semibold">
+                        WhatsApp Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <p class="text-maroon/75 leading-8">
+                  I would like to share feedback regarding my wife's bridal
+                  makeup for our marriage. The makeup was done beautifully and
+                  she looked absolutely stunning. <a href="" class="text-blue-600">Read More...</a>
+                </p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-green-500 text-white flex items-center justify-center text-xl"
+                    >
+                      ☎
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">Ammu</h3>
+                      <p class="text-red-400 text-xs">(Bridal Client )</p>
+                      <p class="text-green-600 text-sm font-semibold">
+                        WhatsApp Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <p class="text-maroon/75 leading-8">
+                  Dear Backia Lakshmi, Your Elegant and Professional work speaks
+                  for itself — there’s genuine artistry in your hands 🤗🥰😍
+<a href="" class="text-blue-600">Read More...</a>                </p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-green-500 text-white flex items-center justify-center text-xl"
+                    >
+                      ☎
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">Suji</h3>
+                      <p class="text-green-600 text-sm font-semibold">
+                        WhatsApp Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <p class="text-maroon/75 leading-8">
+                  Saree is gracefully draped with neat pleats and perfectly
+                  suits me .Thank u for the stunning and classy drape ❤️❤️
+                  Classic and elegant style of your saree draping adds beauty to
+                  me darling sister .Perfect drape of pallu showcasing me as
+                  peacock 🦚 Thank u dear . <a href="" class="text-blue-600">Read More...</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-green-500 text-white flex items-center justify-center text-xl"
+                    >
+                      ☎
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">
+                        Renu (Aari work - Stud )
+                      </h3>
+                      <p class="text-blue-600 text-sm font-semibold">
+                        Whatsapp Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <p class="text-maroon/75 leading-8">
+                  I just wanted to express my heartfelt gratitude to you.
+                  Learning Aari work from you has been one of the best decisions
+                  I have made. Because of your patient guidance and the way you
+                  taught me every detail, I was able to gain confidence in my
+                  work. Today, my Aari work business is growing really well, and
+                  I'm receiving many orders. ❤️🙏 <a href="" class="text-blue-600">Read More...</a>
+                </p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-green-500 text-white flex items-center justify-center text-xl"
+                    >
+                      ☎
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">Priyanka</h3>
+                      <p class="text-red-400 text-xs">(Aari work - Stud )</p>
+                      <p class="text-green-600 text-sm font-semibold">
+                        WhatsApp Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <p class="text-maroon/75 leading-8">
+                  Nee ga online and offline rendulaum nala ve teach panuniga
+                  akka athu mattum ilama matha place veda class fees less amount
+                  vakuriga aparam epa ethulayavathu doubt nalum solli kuduriga <a href="" class="text-blue-600">Read More...</a>
+                </p>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-green-500 text-white flex items-center justify-center text-xl"
+                    >
+                      ☎
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">Saree Draping Client</h3>
+                      <p class="text-green-600 text-sm font-semibold">
+                        WhatsApp Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <p class="text-maroon/75 leading-8">
+                  “Saree draping neat ah pannirundhinga. Function full
+                  comfortable ah irundhuchu.”
+                </p>
+              </div>
+            </div>
+
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-white border border-gold/40 flex items-center justify-center font-bold text-xl"
+                    >
+                      G
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">Yogeswari M</h3>
+                      <p class="text-blue-600 text-sm font-semibold">
+                        Google Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <p class="text-maroon/75 leading-8">
+                  Your aari work is amazing and its affordable price ❤️your
+                  bridal makeup is unique and skin based makeup i really loved
+                  it .😍 <a href="" class="text-blue-600">Read More...</a>
+                </p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-white border border-gold/40 flex items-center justify-center font-bold text-xl"
+                    >
+                      G
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">Chitra Chitra</h3>
+                      <p class="text-blue-600 text-sm font-semibold">
+                        Google Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <p class="text-maroon/75 leading-8">Your work is excellent.</p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-white border border-gold/40 flex items-center justify-center font-bold text-xl"
+                    >
+                      G
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">Joseph Raj</h3>
+                      <p class="text-blue-600 text-sm font-semibold">
+                        Google Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+                <p class="text-maroon/75 leading-8">Trust to buy
+Affordable price ...
+Good response 😊✨</p>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-white border border-gold/40 flex items-center justify-center font-bold text-xl"
+                    >
+                      G
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">Jeevitha Jeevee</h3>
+                      <p class="text-blue-600 text-sm font-semibold">
+                        Google Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-white border border-gold/40 flex items-center justify-center font-bold text-xl"
+                    >
+                      G
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">Shilviya Arun</h3>
+                      <p class="text-blue-600 text-sm font-semibold">
+                        Google Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+              </div>
+            </div>
+            <div class="swiper-slide">
+              <div
+                class="luxury-card rounded-[34px] p-7 min-h-[270px] hover:-translate-y-3 hover:shadow-sm transition-all duration-500"
+              >
+                <div class="flex items-center justify-between mb-5">
+                  <div class="flex items-center gap-3">
+                    <div
+                      class="w-12 h-12 rounded-full bg-white border border-gold/40 flex items-center justify-center font-bold text-xl"
+                    >
+                      G
+                    </div>
+                    <div>
+                      <h3 class="font-bold text-lg">Aswini Brindha</h3>
+                      <p class="text-blue-600 text-sm font-semibold">
+                        Google Review
+                      </p>
+                    </div>
+                  </div>
+                  <span class="text-gold text-md"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></span>
+                </div>
+              </div>
+            </div>
+
+          <div class="swiper-pagination"></div>
+        </div>
+      </div>
+    </section>
+
+    <section
+  id="contact"
+  class="py-24 bg-gradient-to-br from-pinkSoft via-white to-cream overflow-hidden"
+>
+  <div class="max-w-7xl mx-auto px-5 md:px-8">
+    <div class="text-center mb-12 scroll-animate">
+      <p class="text-rose uppercase tracking-[4px] text-sm font-bold">
+        Contact Us
+      </p>
+      <h2 class="font-playfair text-4xl md:text-5xl font-bold mt-3 text-maroon">
+        Visit & Connect With Om Sri
+      </h2>
+      <div class="w-48 h-[2px] gold-line mx-auto mt-6"></div>
+    </div>
+
+    <div class="grid lg:grid-cols-2 gap-10 items-stretch">
+      <div class="luxury-card rounded-[34px] p-8">
+        <h3 class="font-playfair text-3xl font-bold text-maroon mb-6">
+          Om Sri Fashion Boutique
+        </h3>
+
+       <div class="space-y-6">
+
+  <!-- Phone -->
+  <div class="flex items-start gap-4">
+    <div
+      class="w-12 h-12 rounded-full bg-pinkSoft border border-gold/30 flex items-center justify-center text-rose text-xl"
+    >
+      <i class="fa-solid fa-phone"></i>
+    </div>
+
+    <div>
+      <p class="text-rose text-sm font-semibold">Phone</p>
+      <p class="text-lg font-bold mt-1">+91 75300 58420</p>
+    </div>
+  </div>
+
+  <!-- Location -->
+  <div class="flex items-start gap-4">
+    <div
+      class="w-12 h-12 rounded-full bg-pinkSoft border border-gold/30 flex items-center justify-center text-rose text-xl"
+    >
+      <i class="fa-solid fa-location-dot"></i>
+    </div>
+
+    <div>
+      <p class="text-rose text-sm font-semibold">Location</p>
+      <p class="text-lg font-bold mt-1">
+        Murugan Temple Near,<br />
+        YMR Patty, Dindigul - 624001
+      </p>
+    </div>
+  </div>
+
+  <!-- Message -->
+  <div class="flex items-start gap-4">
+    
+
+    <div class="ml-5">
+      <p class="text-rose text-sm font-semibold">Follow Us</p>
+      <p class="text-maroon/70 leading-8 mt-1">
+        Follow our Instagram, YouTube and Google pages.
+        Support us with your ratings and reviews
+        <i class="fa-solid fa-heart text-red-500"></i>
+      </p>
+    </div>
+  </div>
+
+</div>
+
+        <a
+          href="https://wa.me/917530058420"
+          target="_blank"
+          class="shine-btn inline-block mt-8 bg-maroon text-white px-8 py-3 rounded-full font-bold hover:bg-rose transition btn-glow"
+        ><i class="fa-solid fa-calendar-check mr-2"></i>
+Book Appointment
+        </a>
+      </div>
+
+      <div class="rounded-[34px] overflow-hidden shadow-2xl border-4 border-white">
+        <iframe
+          src="https://www.google.com/maps?q=Om%20Sri%20Fashion%20Boutique%20Dindigul&output=embed"
+          width="100%"
+          height="100%"
+          style="border:0; min-height: 430px;"
+          allowfullscreen=""
+          loading="lazy"
+        ></iframe>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="fixed right-5 bottom-24 z-[9999]">
+  <div id="socialIcons" class="hidden flex-col gap-3 mb-4">
+    <a
+      href="https://www.instagram.com/baby_girl_artist_dindigul"
+      target="_blank"
+      class="w-12 h-12 rounded-full bg-pink-500 text-white flex items-center justify-center shadow-lg hover:scale-110 transition"
+      title="Instagram Makeup"
+    >
+      <i class="fa-solid fa-mortar-pestle"></i>
+    </a>
+
+    <a
+      href="https://www.instagram.com/omsri_fashion"
+      target="_blank"
+      class="w-12 h-12 rounded-full bg-rose text-white flex items-center justify-center shadow-lg hover:scale-110 transition"
+      title="Instagram Boutique"
+    >
+     <i class="fa-solid fa-child-dress"></i>
+    </a>
+
+    <a
+      href="https://youtube.com/@omsrifashionboutique"
+      target="_blank"
+      class="w-12 h-12 rounded-full bg-red-600 text-white flex items-center justify-center shadow-lg hover:scale-110 transition"
+      title="YouTube"
+    >
+      <i class="fa-brands fa-youtube"></i>
+    </a>
+
+    <a
+      href="https://share.google/BK1OWwZz2z2FWRTpe"
+      target="_blank"
+      class="w-12 h-12 rounded-full bg-white text-maroon border border-gold flex items-center justify-center shadow-lg hover:scale-110 transition"
+      title="Google Page"
+    >
+      <i class="fa-solid fa-star"></i>
+    </a>
+
+    <a
+      href="https://wa.me/917530058420"
+      target="_blank"
+      class="w-12 h-12 rounded-full bg-green-500 text-white flex items-center justify-center shadow-lg hover:scale-110 transition"
+      title="WhatsApp"
+    >
+      <i class="fa-brands fa-whatsapp"></i>
+    </a>
+  </div>
+
+  <button
+    type="button"
+    onclick="toggleSocialIcons()"
+    class="w-14 h-14 rounded-full bg-maroon text-white flex items-center justify-center shadow-2xl hover:bg-rose hover:scale-110 transition text-2xl"
+  >
+    <i class="fa-brands fa-bluesky"></i>
+  </button>
+</div>
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+
+    <script>
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      document.querySelectorAll("#mobileMenu a").forEach((link) => {
+        link.addEventListener("click", () => {
+          mobileMenu.classList.add("hidden");
+        });
+      });
+
+      const animatedItems = document.querySelectorAll(".scroll-animate");
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) {
+              entry.target.classList.add("show");
+            }
+          });
+        },
+        { threshold: 0.18 },
+      );
+
+      animatedItems.forEach((item) => observer.observe(item));
+
+      new Swiper(".reviewSwiper", {
+        loop: true,
+        speed: 900,
+        spaceBetween: 30,
+        autoplay: {
+          delay: 2600,
+          disableOnInteraction: false,
+        },
+        pagination: {
+          el: ".swiper-pagination",
+          clickable: true,
+        },
+        breakpoints: {
+          0: { slidesPerView: 1 },
+          768: { slidesPerView: 2 },
+          1200: { slidesPerView: 3 },
+        },
+      });
+
+      // Image Tabs
+      document.addEventListener("DOMContentLoaded", function () {
+        const galleryTabs = document.querySelectorAll(".gallery-tab");
+        const galleryContents = document.querySelectorAll(".gallery-content");
+
+        galleryTabs.forEach((tab) => {
+          tab.addEventListener("click", function () {
+            const target = this.getAttribute("data-tab");
+
+            galleryTabs.forEach((btn) => {
+              btn.classList.remove("bg-maroon", "text-white", "shadow-xs");
+              btn.classList.add(
+                "border",
+                "border-gold",
+                "text-maroon",
+                "bg-white",
+              );
+            });
+
+            this.classList.add("bg-maroon", "text-white", "shadow-xs");
+            this.classList.remove(
+              "border",
+              "border-gold",
+              "text-maroon",
+              "bg-white",
+            );
+
+            galleryContents.forEach((content) => {
+              content.classList.add("hidden");
+            });
+
+            const activeContent = document.getElementById(target);
+            if (activeContent) {
+              activeContent.classList.remove("hidden");
+            }
+          });
+        });
+      });
+
+
+        function toggleSocialIcons() {
+    const icons = document.getElementById("socialIcons");
+    icons.classList.toggle("hidden");
+    icons.classList.toggle("flex");
+  }
+
+    </script>
+  </body>
+</html>
